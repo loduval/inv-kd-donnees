@@ -2,7 +2,46 @@
  "application": "inventaire-simple",
  "version": "2.7.1 · 18/12/2026",
  "session": "20261218115209-9TAA",
- "envoye": "2026-12-18 11:52:58",
- "motif": "activation",
- "journal": []
+ "envoye": "2026-12-18 11:55:24",
+ "motif": "ouverture",
+ "journal": [
+  {
+   "type": "article",
+   "ref": "305449",
+   "brut": "305449",
+   "n": 1,
+   "h": "2026-12-18 11:53:54",
+   "annule": "2026-12-18 11:54:38"
+  },
+  {
+   "type": "quantite",
+   "ref": "305449",
+   "qte": 1,
+   "mode": "saisie",
+   "n": 2,
+   "h": "2026-12-18 11:54:01",
+   "annule": "2026-12-18 11:54:36"
+  },
+  {
+   "type": "annulation",
+   "ref": "305449",
+   "cible": 2,
+   "n": 3,
+   "h": "2026-12-18 11:54:36"
+  },
+  {
+   "type": "annulation",
+   "ref": "305449",
+   "cible": 1,
+   "n": 4,
+   "h": "2026-12-18 11:54:38"
+  },
+  {
+   "type": "article",
+   "ref": "305464",
+   "brut": "305464",
+   "n": 5,
+   "h": "2026-12-18 11:54:50"
+  }
+ ]
 }
